@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="fala, eu sou o yan! — jogador da Seleção Brasileira, bola de futebol e cachorro caramelo" width="100%">
+  <img src="assets/banner.svg" alt="Opa, eu sou o yan! — jogador da Seleção Brasileira, bola de futebol e cachorro caramelo" width="100%">
 </p>
 
 ## Yan Pablo
