@@ -40,7 +40,7 @@
 
 <!-- texto -->
 <text x="60" y="118" class="mono" font-size="14" letter-spacing="3" fill="#3ddc84">MATCH DAY // CÓDIGO EM CAMPO</text>
-<text x="56" y="182" class="sans" font-size="54" font-weight="800" fill="#e6edf3">fala, eu sou o yan! <tspan fill="#f5b82e">⚽</tspan></text>
+<text x="56" y="182" class="sans" font-size="54" font-weight="800" fill="#e6edf3">Opa, eu sou o Yan <tspan fill="#f5b82e">⚽</tspan></text>
 <text x="60" y="220" class="sans" font-size="19" fill="#8aa4b8">Yan Pablo · estudante de Engenharia de Software</text>
 <text x="60" y="258" class="sans" font-size="21" fill="#e6edf3">sistemas que resolvem problemas reais — jogando sério em cada linha.</text>
 
