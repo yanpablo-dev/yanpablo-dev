@@ -1,14 +1,24 @@
-## Olá, eu sou o Yan  👋
+<p align="center">
+  <img src="assets/banner.svg" alt="fala, eu sou o yan! — jogador do Barcelona, bola de futebol e cachorro caramelo" width="100%">
+</p>
 
-Estudante de **Engenharia de Software** (5º semestre) no Brasil 🇧🇷.
+## Yan Pablo
+
+**Estudante de Engenharia de Software (5º semestre) · Brasil 🇧🇷**
+
 Gosto de transformar problemas reais do dia a dia de empresas em sistemas que funcionam de verdade —
-automação de documentos, integrações e monitoramento de infraestrutura.
+automação de documentos, integrações e monitoramento de infraestrutura. ⚽🐶
 
-### 🛠️ Tecnologias
+<p>
+  <a href="#-projetos-em-destaque"><img src="assets/btn-projetos.svg" alt="Projetos"></a>
+  <a href="#%EF%B8%8F-tecnologias"><img src="assets/btn-tecnologias.svg" alt="Tecnologias"></a>
+  <a href="#-no-momento"><img src="assets/btn-andamento.svg" alt="Em andamento"></a>
+  <a href="#-contato"><img src="assets/btn-contato.svg" alt="Contato"></a>
+</p>
 
-`Python` · `C` · `SQL` · `SQLite` · `HTML` · `CSS` · `JavaScript` · `Node.js` · `PowerShell` · `React` · `PostgreSQL` · `Docker` · `Git`
+---
 
-### 🚀 Projetos em destaque
+### ⚽ Projetos em destaque
 
 | Projeto | O que faz | Tecnologias | Demo |
 |---|---|---|---|
@@ -17,11 +27,26 @@ automação de documentos, integrações e monitoramento de infraestrutura.
 | [**Sistema de Contratos**](https://github.com/yanpablo-dev/sistema-contratos-demo) | Sistema web para escritórios de contabilidade: contratos, propostas e fluxo de cobrança, com geração de Word e PDF, consulta de CNPJ e assinatura eletrônica. | Python, HTML, CSS, JavaScript | [▶ Abrir](https://sistema-contratos-demo.onrender.com) |
 | [**SISCON**](https://github.com/yanpablo-dev/SISCON) | Gestão de condomínios: cobranças em lote, inadimplência com multa e juros, financeiro, orçamento anual, fornecedores, manutenção e reservas, com dashboard analítico e permissões por perfil. Node.js sem dependências externas. | Node.js, JavaScript, HTML, CSS | [▶ Abrir](https://siscon-demo.onrender.com) |
 
-### 📚 No momento
+### 🛠️ Tecnologias
+
+![Python](https://img.shields.io/badge/Python-0d2233?style=for-the-badge&logo=python&logoColor=3ddc84)
+![C](https://img.shields.io/badge/C-0d2233?style=for-the-badge&logo=c&logoColor=3ddc84)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d2233?style=for-the-badge&logo=javascript&logoColor=f5b82e)
+![Node.js](https://img.shields.io/badge/Node.js-0d2233?style=for-the-badge&logo=nodedotjs&logoColor=3ddc84)
+![React](https://img.shields.io/badge/React-0d2233?style=for-the-badge&logo=react&logoColor=3ddc84)
+![HTML5](https://img.shields.io/badge/HTML5-0d2233?style=for-the-badge&logo=html5&logoColor=f5b82e)
+![CSS3](https://img.shields.io/badge/CSS3-0d2233?style=for-the-badge&logo=css&logoColor=3ddc84)
+![SQLite](https://img.shields.io/badge/SQLite-0d2233?style=for-the-badge&logo=sqlite&logoColor=3ddc84)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d2233?style=for-the-badge&logo=postgresql&logoColor=3ddc84)
+![Docker](https://img.shields.io/badge/Docker-0d2233?style=for-the-badge&logo=docker&logoColor=3ddc84)
+![PowerShell](https://img.shields.io/badge/PowerShell-0d2233?style=for-the-badge&logo=gnometerminal&logoColor=f5b82e)
+![Git](https://img.shields.io/badge/Git-0d2233?style=for-the-badge&logo=git&logoColor=f5b82e)
+
+### 🏃 No momento
 
 - Aprofundando em redes, segurança e arquitetura de sistemas
 - Sempre aprendendo e construindo novos projetos
 
 ### 📫 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yan-pablo-machado-costa-34504630a/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d2233?style=for-the-badge&logo=linkedin&logoColor=3ddc84)](https://www.linkedin.com/in/yan-pablo-machado-costa-34504630a/)
