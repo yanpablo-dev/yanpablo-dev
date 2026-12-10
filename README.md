@@ -4,7 +4,7 @@
 
 ## Yan Pablo
 
-**Estudante de Engenharia de Software (5º semestre) · Brasil 🇧🇷**
+**Desenvolvedor Full-Stack em formação · Estudante de Engenharia de Software (5º semestre) · Estagiário de desenvolvimento · Brasília, DF 🇧🇷**
 
 Gosto de transformar problemas reais do dia a dia de empresas em sistemas que funcionam de verdade —
 automação de documentos, integrações e monitoramento de infraestrutura. ⚽🐶
@@ -23,9 +23,12 @@ automação de documentos, integrações e monitoramento de infraestrutura. ⚽�
 | Projeto | O que faz | Tecnologias | Demo |
 |---|---|---|---|
 | [**Dragon's Legacy**](https://github.com/yanpablo-dev/dragons-legacy) | RPG de ação 2D em pixel art feito do zero, sem engine nem bibliotecas: 6 heróis, 8 regiões, panteão com 10 deuses gregos e 50 poderes divinos, 8 chefões em 3 fases e 5 chefes lendários escondidos. Arte e música geradas por código e co-op em rede local para até 4 jogadores.<br>✅ **Resultado:** 30 testes automatizados (combate, poderes, chefões e telas) no GitHub Actions; servidor WebSocket do co-op em Python só com a biblioteca padrão. | JavaScript, HTML5 Canvas, Web Audio, Python | [▶ Código](https://github.com/yanpablo-dev/dragons-legacy) |
-| [**VIGIL**](https://github.com/yanpablo-dev/VIGIL) | Central de monitoramento de infraestrutura: acompanha CPU, memória, disco, rede e alertas de vários computadores Windows e Linux em um único painel, inclusive em redes diferentes. Agentes com comunicação HTTPS, token individual por dispositivo e serviço do Windows / systemd.<br>✅ **Resultado:** nenhuma porta aberta nos computadores monitorados (o agente só faz conexões de saída); demo com 8 máquinas simuladas pelo mesmo protocolo dos agentes. | Python, SQLite, JavaScript, PowerShell, Bash | [▶ Abrir](https://vigil-demo.onrender.com) |
+| [**HelpDesk Enterprise**](https://github.com/yanpablo-dev/helpdesk-enterprise) | Central de serviços de TI no estilo ITSM: chamados, filas por equipe, prioridade pela matriz impacto × urgência, **SLA com alertas e escalonamento automático**, base de conhecimento que sugere artigos enquanto o usuário digita e painel com MTTR, MTTA, SLA e satisfação. Três perfis (solicitante, técnico e administrador).<br>✅ **Resultado:** 19 testes automatizados da API e das regras de SLA no GitHub Actions — Ubuntu e Windows, Node 20 e 22, contra um PostgreSQL 16 real — e checagem da imagem Docker. | React, Node.js, Express, PostgreSQL, Docker | [▶ Abrir](https://helpdesk-enterprise-demo.onrender.com) |
+| [**VIGIL**](https://github.com/yanpablo-dev/VIGIL) | Central de monitoramento de infraestrutura: acompanha CPU, memória, disco, rede e alertas de vários computadores Windows e Linux em um único painel, inclusive em redes diferentes. Agentes com comunicação HTTPS, token individual por dispositivo e serviço do Windows / systemd.<br>✅ **Resultado:** nenhuma porta aberta nos computadores monitorados (o agente só faz conexões de saída); demo com 8 máquinas simuladas pelo mesmo protocolo dos agentes; 10 testes automatizados (segurança e fluxo completo do agente pela API) em Ubuntu e Windows. | Python, SQLite, JavaScript, PowerShell, Bash | [▶ Abrir](https://vigil-demo.onrender.com) |
 | [**Sistema de Contratos**](https://github.com/yanpablo-dev/sistema-contratos-demo) | Sistema web para escritórios de contabilidade: contratos, propostas e fluxo de cobrança, com geração de Word e PDF, consulta de CNPJ e assinatura eletrônica.<br>✅ **Resultado:** em uso no dia a dia de um escritório de contabilidade; 26 testes automatizados no GitHub Actions (Ubuntu e Windows, Python 3.10 e 3.12). | Python, HTML, CSS, JavaScript | [▶ Abrir](https://sistema-contratos-demo.onrender.com) |
 | [**SISCON**](https://github.com/yanpablo-dev/SISCON) | Gestão de condomínios: cobranças em lote, inadimplência com multa e juros, financeiro, orçamento anual, fornecedores, manutenção e reservas, com dashboard analítico e permissões por perfil. Node.js sem dependências externas.<br>✅ **Resultado:** roda sem `npm install`; 13 testes automatizados (multa, juros e fluxo completo pela API) em Ubuntu e Windows, Node 20 e 22. | Node.js, JavaScript, HTML, CSS | [▶ Abrir](https://siscon-demo.onrender.com) |
+
+> ⏱️ As demonstrações rodam no plano gratuito do Render: o primeiro acesso depois de um tempo parado pode levar até 1 minuto. Todos os dados das demos são fictícios.
 
 ### 🛠️ Tecnologias
 
