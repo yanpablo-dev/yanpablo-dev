@@ -55,5 +55,5 @@ automação de documentos, integrações e monitoramento de infraestrutura. ⚽�
 
 ### 📫 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d2233?style=for-the-badge&logo=linkedin&logoColor=3ddc84)](https://www.linkedin.com/in/yan-pablo-machado-costa-34504630a/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d2233?style=for-the-badge&logo=linkedin&logoColor=3ddc84)](https://www.linkedin.com/in/yanpablo-dev/)
 [![E-mail](https://img.shields.io/badge/E--mail-0d2233?style=for-the-badge&logo=gmail&logoColor=f5b82e)](mailto:pyan48271@gmail.com)
