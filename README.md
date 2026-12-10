@@ -27,8 +27,9 @@ automação de documentos, integrações e monitoramento de infraestrutura. ⚽�
 | [**VIGIL**](https://github.com/yanpablo-dev/VIGIL) | Central de monitoramento de infraestrutura: acompanha CPU, memória, disco, rede e alertas de vários computadores Windows e Linux em um único painel, inclusive em redes diferentes. Agentes com comunicação HTTPS, token individual por dispositivo e serviço do Windows / systemd.<br>✅ **Resultado:** nenhuma porta aberta nos computadores monitorados (o agente só faz conexões de saída); demo com 8 máquinas simuladas pelo mesmo protocolo dos agentes; 10 testes automatizados (segurança e fluxo completo do agente pela API) em Ubuntu e Windows. | Python, SQLite, JavaScript, PowerShell, Bash | [▶ Abrir](https://vigil-demo.onrender.com) |
 | [**Sistema de Contratos**](https://github.com/yanpablo-dev/sistema-contratos-demo) | Sistema web para escritórios de contabilidade: contratos, propostas e fluxo de cobrança, com geração de Word e PDF, consulta de CNPJ e assinatura eletrônica.<br>✅ **Resultado:** em uso no dia a dia de um escritório de contabilidade; 26 testes automatizados no GitHub Actions (Ubuntu e Windows, Python 3.10 e 3.12). | Python, HTML, CSS, JavaScript | [▶ Abrir](https://sistema-contratos-demo.onrender.com) |
 | [**SISCON**](https://github.com/yanpablo-dev/SISCON) | Gestão de condomínios: cobranças em lote, inadimplência com multa e juros, financeiro, orçamento anual, fornecedores, manutenção e reservas, com dashboard analítico e permissões por perfil. Node.js sem dependências externas.<br>✅ **Resultado:** roda sem `npm install`; 13 testes automatizados (multa, juros e fluxo completo pela API) em Ubuntu e Windows, Node 20 e 22. | Node.js, JavaScript, HTML, CSS | [▶ Abrir](https://siscon-demo.onrender.com) |
+| [**TH Móveis Planejados**](https://github.com/yanpablo-dev/th-moveis-site) | Site portfólio para uma loja de móveis planejados, com **showroom interativo**: uma cozinha montada em tempo real no navegador em que o visitante gira o ambiente, abre portas, gavetas e armários de vidro, troca entre 8 acabamentos e acende o LED. Todos os botões de contato levam direto ao Instagram da loja.<br>✅ **Resultado:** no ar para um cliente real; tudo em um único arquivo, sem build e sem modelos 3D externos (texturas de madeira e mármore geradas por código); publicado no Firebase Hosting. | JavaScript, Three.js (WebGL), HTML, CSS, Firebase | [▶ Abrir](https://thmoveis.web.app) |
 
-> ⏱️ As demonstrações rodam no plano gratuito do Render: o primeiro acesso depois de um tempo parado pode levar até 1 minuto. Todos os dados das demos são fictícios.
+> ⏱️ As demonstrações rodam no plano gratuito do Render: o primeiro acesso depois de um tempo parado pode levar até 1 minuto. Todos os dados das demos são fictícios. O site da TH Móveis é o site real da loja, publicado no Firebase.
 
 ### 🛠️ Tecnologias
 
@@ -39,6 +40,8 @@ automação de documentos, integrações e monitoramento de infraestrutura. ⚽�
 ![React](https://img.shields.io/badge/React-0d2233?style=for-the-badge&logo=react&logoColor=3ddc84)
 ![HTML5](https://img.shields.io/badge/HTML5-0d2233?style=for-the-badge&logo=html5&logoColor=f5b82e)
 ![CSS3](https://img.shields.io/badge/CSS3-0d2233?style=for-the-badge&logo=css&logoColor=3ddc84)
+![Three.js](https://img.shields.io/badge/Three.js-0d2233?style=for-the-badge&logo=threedotjs&logoColor=f5b82e)
+![Firebase](https://img.shields.io/badge/Firebase-0d2233?style=for-the-badge&logo=firebase&logoColor=f5b82e)
 ![SQLite](https://img.shields.io/badge/SQLite-0d2233?style=for-the-badge&logo=sqlite&logoColor=3ddc84)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d2233?style=for-the-badge&logo=postgresql&logoColor=3ddc84)
 ![Docker](https://img.shields.io/badge/Docker-0d2233?style=for-the-badge&logo=docker&logoColor=3ddc84)
