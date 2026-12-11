@@ -7,7 +7,7 @@
 **Desenvolvedor Full-Stack em formação · Estudante de Engenharia de Software (5º semestre) · Estagiário de desenvolvimento · Brasília, DF 🇧🇷**
 
 Gosto de transformar problemas reais do dia a dia de empresas em sistemas que funcionam de verdade —
-automação de documentos, integrações e monitoramento de infraestrutura. ⚽🐶
+automação de documentos, integrações e monitoramento de infraestrutura.
 
 <p>
   <a href="#-projetos-em-destaque"><img src="assets/btn-projetos.svg" alt="Projetos"></a>
@@ -18,7 +18,7 @@ automação de documentos, integrações e monitoramento de infraestrutura. ⚽�
 
 ---
 
-### ⚽ Projetos em destaque
+### 🌳 Projetos em destaque
 
 | Projeto | O que faz | Tecnologias | Demo |
 |---|---|---|---|
@@ -34,23 +34,23 @@ automação de documentos, integrações e monitoramento de infraestrutura. ⚽�
 
 ### 🛠️ Tecnologias
 
-![Python](https://img.shields.io/badge/Python-0d2233?style=for-the-badge&logo=python&logoColor=3ddc84)
-![C](https://img.shields.io/badge/C-0d2233?style=for-the-badge&logo=c&logoColor=3ddc84)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d2233?style=for-the-badge&logo=javascript&logoColor=f5b82e)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d2233?style=for-the-badge&logo=typescript&logoColor=3ddc84)
-![Next.js](https://img.shields.io/badge/Next.js-0d2233?style=for-the-badge&logo=nextdotjs&logoColor=f5b82e)
-![Node.js](https://img.shields.io/badge/Node.js-0d2233?style=for-the-badge&logo=nodedotjs&logoColor=3ddc84)
-![React](https://img.shields.io/badge/React-0d2233?style=for-the-badge&logo=react&logoColor=3ddc84)
-![HTML5](https://img.shields.io/badge/HTML5-0d2233?style=for-the-badge&logo=html5&logoColor=f5b82e)
-![CSS3](https://img.shields.io/badge/CSS3-0d2233?style=for-the-badge&logo=css&logoColor=3ddc84)
-![Three.js](https://img.shields.io/badge/Three.js-0d2233?style=for-the-badge&logo=threedotjs&logoColor=f5b82e)
-![Firebase](https://img.shields.io/badge/Firebase-0d2233?style=for-the-badge&logo=firebase&logoColor=f5b82e)
-![SQLite](https://img.shields.io/badge/SQLite-0d2233?style=for-the-badge&logo=sqlite&logoColor=3ddc84)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d2233?style=for-the-badge&logo=postgresql&logoColor=3ddc84)
-![Prisma](https://img.shields.io/badge/Prisma-0d2233?style=for-the-badge&logo=prisma&logoColor=3ddc84)
-![Docker](https://img.shields.io/badge/Docker-0d2233?style=for-the-badge&logo=docker&logoColor=3ddc84)
-![PowerShell](https://img.shields.io/badge/PowerShell-0d2233?style=for-the-badge&logo=gnometerminal&logoColor=f5b82e)
-![Git](https://img.shields.io/badge/Git-0d2233?style=for-the-badge&logo=git&logoColor=f5b82e)
+![Python](https://img.shields.io/badge/Python-111113?style=for-the-badge&logo=python&logoColor=e4e4e7)
+![C](https://img.shields.io/badge/C-111113?style=for-the-badge&logo=c&logoColor=e4e4e7)
+![JavaScript](https://img.shields.io/badge/JavaScript-111113?style=for-the-badge&logo=javascript&logoColor=e4e4e7)
+![TypeScript](https://img.shields.io/badge/TypeScript-111113?style=for-the-badge&logo=typescript&logoColor=e4e4e7)
+![Next.js](https://img.shields.io/badge/Next.js-111113?style=for-the-badge&logo=nextdotjs&logoColor=e4e4e7)
+![Node.js](https://img.shields.io/badge/Node.js-111113?style=for-the-badge&logo=nodedotjs&logoColor=e4e4e7)
+![React](https://img.shields.io/badge/React-111113?style=for-the-badge&logo=react&logoColor=e4e4e7)
+![HTML5](https://img.shields.io/badge/HTML5-111113?style=for-the-badge&logo=html5&logoColor=e4e4e7)
+![CSS3](https://img.shields.io/badge/CSS3-111113?style=for-the-badge&logo=css&logoColor=e4e4e7)
+![Three.js](https://img.shields.io/badge/Three.js-111113?style=for-the-badge&logo=threedotjs&logoColor=e4e4e7)
+![Firebase](https://img.shields.io/badge/Firebase-111113?style=for-the-badge&logo=firebase&logoColor=e4e4e7)
+![SQLite](https://img.shields.io/badge/SQLite-111113?style=for-the-badge&logo=sqlite&logoColor=e4e4e7)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111113?style=for-the-badge&logo=postgresql&logoColor=e4e4e7)
+![Prisma](https://img.shields.io/badge/Prisma-111113?style=for-the-badge&logo=prisma&logoColor=e4e4e7)
+![Docker](https://img.shields.io/badge/Docker-111113?style=for-the-badge&logo=docker&logoColor=e4e4e7)
+![PowerShell](https://img.shields.io/badge/PowerShell-111113?style=for-the-badge&logo=gnometerminal&logoColor=e4e4e7)
+![Git](https://img.shields.io/badge/Git-111113?style=for-the-badge&logo=git&logoColor=e4e4e7)
 
 ### 🏃 No momento
 
@@ -59,5 +59,5 @@ automação de documentos, integrações e monitoramento de infraestrutura. ⚽�
 
 ### 📫 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d2233?style=for-the-badge&logo=linkedin&logoColor=3ddc84)](https://www.linkedin.com/in/yanpablo-dev/)
-[![E-mail](https://img.shields.io/badge/E--mail-0d2233?style=for-the-badge&logo=gmail&logoColor=f5b82e)](mailto:pyan48271@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111113?style=for-the-badge&logo=linkedin&logoColor=e4e4e7)](https://www.linkedin.com/in/yanpablo-dev/)
+[![E-mail](https://img.shields.io/badge/E--mail-111113?style=for-the-badge&logo=gmail&logoColor=e4e4e7)](mailto:pyan48271@gmail.com)
