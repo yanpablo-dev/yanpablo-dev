@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="123" height="38" viewBox="0 0 123 38" role="img" aria-label="Contato">
-<rect x="1" y="1" width="121" height="36" rx="9" fill="#0c0c0e" stroke="#a1a1aa" stroke-opacity=".55" stroke-width="1"/>
-<text x="18" y="24" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="500" letter-spacing=".3" fill="#e4e4e7">Contato</text>
-<path d="M93 19h12m-5-5 5 5-5 5" fill="none" stroke="#e4e4e7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<defs><linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f5"/><stop offset=".45" stop-color="#b4b4bb"/><stop offset=".7" stop-color="#e4e4e7"/><stop offset="1" stop-color="#8b8b93"/></linearGradient></defs>
+<rect x="1" y="1" width="121" height="36" rx="9" fill="url(#p)" stroke="#d4d4d8" stroke-width="1"/>
+<text x="18" y="24" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="500" letter-spacing=".3" fill="#0c0c0e">Contato</text>
+<path d="M93 19h12m-5-5 5 5-5 5" fill="none" stroke="#0c0c0e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
