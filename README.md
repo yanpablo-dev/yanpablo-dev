@@ -10,6 +10,7 @@ Gosto de transformar problemas reais do dia a dia de empresas em sistemas que fu
 automação de documentos, integrações e monitoramento de infraestrutura.
 
 <p>
+  <a href="https://yanpablo-dev.github.io"><img src="assets/btn-portfolio.svg" alt="Portfólio interativo"></a>
   <a href="#-projetos-em-destaque"><img src="assets/btn-projetos.svg" alt="Projetos"></a>
   <a href="#%EF%B8%8F-tecnologias"><img src="assets/btn-tecnologias.svg" alt="Tecnologias"></a>
   <a href="#-no-momento"><img src="assets/btn-andamento.svg" alt="Em andamento"></a>
@@ -60,5 +61,6 @@ automação de documentos, integrações e monitoramento de infraestrutura.
 
 ### 📫 Contato
 
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-111113?style=for-the-badge&logo=githubpages&logoColor=e4e4e7)](https://yanpablo-dev.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-111113?style=for-the-badge&logo=linkedin&logoColor=e4e4e7)](https://www.linkedin.com/in/yanpablo-dev/)
 [![E-mail](https://img.shields.io/badge/E--mail-111113?style=for-the-badge&logo=gmail&logoColor=e4e4e7)](mailto:pyan48271@gmail.com)
